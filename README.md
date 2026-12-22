@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Binary Tree
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0324-wiggle-sort-ii) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0307-range-sum-query-mutable](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0324-wiggle-sort-ii](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0324-wiggle-sort-ii) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Matrix
 |  |
 | ------- |
@@ -243,11 +246,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Segment Tree
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Sqrt Decomposition
 |  |
 | ------- |
@@ -264,14 +269,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Ordered Set
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Treap
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
 ## Stack
 |  |
 | ------- |
