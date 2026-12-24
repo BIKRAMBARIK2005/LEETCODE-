@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0257-binary-tree-paths) |
 | [0310-minimum-height-trees](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0310-minimum-height-trees) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0324-wiggle-sort-ii) |
 | [0327-count-of-range-sum](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0327-count-of-range-sum) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0289-game-of-life](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0304-range-sum-query-2d-immutable) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Math
 |  |
 | ------- |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Recursion
 |  |
 | ------- |
@@ -149,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0241-different-ways-to-add-parentheses) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -206,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0301-remove-invalid-parentheses) |
 | [0310-minimum-height-trees](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -262,10 +268,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0310-minimum-height-trees) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Topological Sort
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0310-minimum-height-trees) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Merge Sort
 |  |
 | ------- |
@@ -309,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0324-wiggle-sort-ii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 <!---LeetCode Topics End-->
