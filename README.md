@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0257-binary-tree-paths) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0257-binary-tree-paths) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 ## Linked List
 |  |
 | ------- |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0306-additive-number](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0306-additive-number) |
 | [0316-remove-duplicate-letters](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0316-remove-duplicate-letters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0318-maximum-product-of-word-lengths) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0321-create-maximum-number) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/BIKRAMBARIK2005/LEETCODE-/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 ## Greedy
 |  |
 | ------- |
